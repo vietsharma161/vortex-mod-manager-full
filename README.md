@@ -62,3 +62,4 @@ Pick one folder for downloads and never change it. I set my downloads path on th
 Vortex Mod Manager Full is an independent utility and is not affiliated with Bethesda Softworks or the games it supports. Game titles and trademarks belong to their respective owners.
 
 <!-- m:c6bb1d9a71 -->
+
